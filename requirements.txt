@@ -1,0 +1,10 @@
+tree-sitter>=0.23
+pyyaml
+jsonlines
+tqdm
+pytest>=7.0
+# tree-sitter-tcl: not on PyPI, build from source:
+#   git clone https://github.com/tree-sitter-grammars/tree-sitter-tcl.git vendor/tree-sitter-tcl
+#   pip install vendor/tree-sitter-tcl
+# NOTE: you may need to add "src/scanner.c" to the ext_modules sources in
+#   vendor/tree-sitter-tcl/setup.py if the build fails with missing scanner symbols.

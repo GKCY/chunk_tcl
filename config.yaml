@@ -1,0 +1,12 @@
+corpus_dir: "./corpus"
+output_path: "./output/chunks.jsonl"
+file_extensions: [".tcl",]
+
+chunking:
+  min_lines: 3
+  max_lines: 80
+  inline_callees: false  # 将 proc 调用的同文件内其他 proc 递归内联到片段中
+
+filtering:
+  dedup: true
+  remove_paths: true
